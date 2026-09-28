@@ -4,341 +4,369 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kainat Javed | Professional Web Developer</title>
+    <title>Kainat Javed | Full-Stack Web Developer & IT Specialist</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0f172a',
+                            card: '#1e293b',
+                            accent: '#3b82f6',
+                            emerald: '#10b981',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
 
     <style>
-        .timeline-line {
-            border-left: 3px solid #2563eb;
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
         }
-
-        .timeline-dot::before {
-            content: '';
-            position: absolute;
-            left: -22px;
-            top: 6px;
-            width: 12px;
-            height: 12px;
-            border-radius: 50%;
-            background-color: #2563eb;
+        .timeline-line {
+            border-left: 2px dashed rgba(59, 130, 246, 0.4);
         }
     </style>
 </head>
 
-<body class="bg-slate-50 text-slate-800 antialiased font-sans">
+<body class="bg-[#0b0f19] text-slate-100 antialiased font-sans selection:bg-blue-500 selection:text-white">
 
-    <nav class="sticky top-0 z-50 bg-slate-900 text-white shadow-lg">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-[#0b0f19]/80 backdrop-blur-md border-b border-slate-800">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16">
-                <div class="flex-shrink-0">
-                    <a href="#" class="text-xl font-bold tracking-wider text-blue-400">KAINAT JAVED</a>
-                </div>
-                <div class="hidden md:block">
-                    <div class="ml-10 flex items-baseline space-x-6">
-                        <a href="#about" class="hover:text-blue-400 px-3 py-2 text-sm font-medium transition">About</a>
-                        <a href="#education"
-                            class="hover:text-blue-400 px-3 py-2 text-sm font-medium transition">Education</a>
-                        <a href="#skills"
-                            class="hover:text-blue-400 px-3 py-2 text-sm font-medium transition">Skills</a>
-                        <a href="#portfolio"
-                            class="hover:text-blue-400 px-3 py-2 text-sm font-medium transition">Projects</a>
-                        <a href="#services"
-                            class="hover:text-blue-400 px-3 py-2 text-sm font-medium transition">Services</a>
-                        <a href="#contact"
-                            class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg text-sm font-medium transition shadow-md">Contact
-                            Me</a>
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-emerald-500 flex items-center justify-center font-bold text-lg text-white shadow-lg shadow-blue-500/20">
+                        KJ
                     </div>
+                    <span class="text-lg font-bold tracking-wider text-white">Kainat<span class="text-blue-500">.</span>Javed</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-sm font-medium text-slate-300 hover:text-blue-400 transition">About</a>
+                    <a href="#experience" class="text-sm font-medium text-slate-300 hover:text-blue-400 transition">Experience & Certifications</a>
+                    <a href="#skills" class="text-sm font-medium text-slate-300 hover:text-blue-400 transition">Skills</a>
+                    <a href="#portfolio" class="text-sm font-medium text-slate-300 hover:text-blue-400 transition">Projects</a>
+                    <a href="#services" class="text-sm font-medium text-slate-300 hover:text-blue-400 transition">Services</a>
+                    <a href="#contact" class="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-500 hover:to-blue-600 text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition shadow-lg shadow-blue-600/30">Contact Me</a>
                 </div>
             </div>
         </div>
     </nav>
 
-    <header
-        class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white py-28 px-4 text-center md:text-left">
-        <div class="max-w-5xl mx-auto grid md:grid-cols-12 gap-8 items-center">
-            <div class="md:col-span-12" data-aos="fade-right" data-aos-duration="1000">
-                <span
-                    class="inline-block bg-blue-500/10 text-blue-400 border border-blue-500/20 text-xs px-3 py-1 rounded-full font-semibold mb-4">
-                    Open for Freelance Contracts & Web Projects
-                </span>
-                <h1 class="text-4xl md:text-6xl font-black mb-4 tracking-tight">
-                    Hi, I'm <span class="text-blue-400">Kainat Javed</span>
-                </h1>
-                <p class="text-lg md:text-xl text-slate-300 max-w-3xl mb-8 leading-relaxed">
-                    A dedicated BS IT student and Full-Stack Web Developer. I specialize in building clean frontend
-                    interfaces and secure backend web systems using HTML, CSS, JavaScript, PHP, and MySQL.
-                </p>
-                <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
-                    <a href="#portfolio"
-                        class="bg-blue-600 text-white px-6 py-3.5 rounded-lg font-medium shadow-lg shadow-blue-600/20 hover:bg-blue-700 transition duration-300 text-center">View
-                        My Projects</a>
-                    <a href="#contact"
-                        class="border border-slate-700 text-slate-300 bg-slate-800/40 px-6 py-3.5 rounded-lg font-medium hover:bg-slate-800 hover:text-white transition duration-300 text-center">Get
-                        In Touch</a>
-                </div>
+    <!-- Header / Hero Section -->
+    <header class="py-24 md:py-32 px-4 relative overflow-hidden">
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-blue-600/10 blur-[120px] rounded-full pointer-events-none"></div>
+        <div class="max-w-4xl mx-auto text-center relative z-10" data-aos="fade-up" data-aos-duration="1000">
+            <div class="inline-flex items-center space-x-2 bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs px-4 py-1.5 rounded-full font-medium mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>Available for Freelance Projects & Full-Time Roles</span>
+            </div>
+            <h1 class="text-4xl md:text-7xl font-extrabold mb-6 tracking-tight leading-tight">
+                Crafting Scalable Web <br class="hidden md:block"><span class="bg-gradient-to-r from-blue-400 via-indigo-300 to-emerald-400 bg-clip-text text-transparent">Solutions & Systems</span>
+            </h1>
+            <p class="text-base md:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Hi, I'm <strong class="text-white font-semibold">Kainat Javed</strong>. A BS IT graduate, NAVTTC Certified Web & IT Specialist bridging clean frontend interfaces with robust backend logic and infrastructure support.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#portfolio" class="bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-xl font-semibold shadow-xl shadow-blue-600/20 transition duration-300 flex items-center justify-center space-x-2">
+                    <span>Explore Projects</span>
+                    <i class="fa fa-arrow-right text-xs"></i>
+                </a>
+                <a href="#contact" class="bg-slate-800/80 hover:bg-slate-800 border border-slate-700 text-slate-200 px-8 py-4 rounded-xl font-semibold transition duration-300 flex items-center justify-center">
+                    Get In Touch
+                </a>
             </div>
         </div>
     </header>
 
-    <section id="about" class="py-20 px-4 max-w-4xl mx-auto" data-aos="fade-up" data-aos-duration="1000">
-        <div class="text-center md:text-left">
-            <h2 class="text-2xl font-bold text-slate-900 border-b-4 border-blue-600 w-16 pb-1 mb-6">About Me</h2>
-            <p class="text-base text-slate-600 leading-relaxed text-justify">
-                A motivated and dedicated BS IT student seeking an opportunity to apply my web development and computer
-                skills in a professional environment. I aim to contribute effectively to organizational goals while
-                gaining practical experience and enhancing my technical abilities. I focus on writing clean code and
-                developing responsive, functional web applications.
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 max-w-4xl mx-auto" data-aos="fade-up">
+        <div class="glass-card p-8 md:p-12 rounded-3xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-emerald-500/5 blur-3xl rounded-full"></div>
+            <h2 class="text-2xl font-bold text-white mb-4 flex items-center space-x-3">
+                <span class="w-8 h-1 bg-blue-500 rounded-full"></span>
+                <span>About Me</span>
+            </h2>
+            <p class="text-slate-300 leading-relaxed text-base md:text-lg">
+                I am a dedicated Information Technology professional with a strong academic background from Govt College University, Faisalabad. Having completed professional certifications under the esteemed <strong class="text-blue-400">NAVTTC</strong> initiative in both <strong class="text-emerald-400">Web Development</strong> and <strong class="text-blue-400">System Administration & IT Infrastructure</strong>, along with practical internship experience at <strong class="text-blue-400">Al-Khidmat Foundation</strong>, I bring robust technical expertise, system troubleshooting capabilities, and clean coding standards to every project.
             </p>
         </div>
     </section>
 
-    <section id="education" class="py-20 px-4 max-w-4xl mx-auto bg-white rounded-2xl shadow-sm border border-slate-100">
-        <h2 class="text-2xl font-bold text-slate-900 border-b-4 border-blue-600 w-16 pb-1 mb-10" data-aos="fade-up">
-            Education</h2>
-        <div class="timeline-line pl-6 ml-3 space-y-10" data-aos="fade-up">
+    <!-- Experience & Certifications Section -->
+    <section id="experience" class="py-20 px-4 max-w-4xl mx-auto">
+        <h2 class="text-2xl font-bold text-white mb-12 flex items-center space-x-3" data-aos="fade-up">
+            <span class="w-8 h-1 bg-blue-500 rounded-full"></span>
+            <span>Experience & NAVTTC Certifications</span>
+        </h2>
+        <div class="timeline-line pl-6 md:pl-8 ml-4 space-y-12" data-aos="fade-up">
 
-            <div class="relative timeline-dot">
-                <h3 class="text-lg font-bold text-slate-900">BS Information Technology</h3>
-                <span class="text-xs text-blue-600 font-semibold block my-1">Govt College University, Faisalabad | 2022
-                    — 2026</span>
-                <p class="text-sm text-slate-500 mt-1">Focusing on database management, web engineering principles,
-                    software logic, and computer network models.</p>
+            <!-- NAVTTC Certification 1 -->
+            <div class="relative">
+                <div class="absolute -left-[31px] md:-left-[35px] top-1.5 w-4 h-4 rounded-full bg-emerald-500 ring-4 ring-[#0b0f19]"></div>
+                <div class="glass-card p-6 rounded-2xl">
+                    <span class="text-xs font-semibold text-emerald-400 uppercase tracking-wider">NAVTTC Certified Course</span>
+                    <h3 class="text-xl font-bold text-white mt-1">Web Development Professional Certification</h3>
+                    <span class="text-xs text-slate-400 block mb-3">Issued via NAVTTC Program</span>
+                    <p class="text-slate-300 text-sm leading-relaxed">Comprehensive professional training covering advanced frontend frameworks, responsive CSS architectures, and dynamic database-driven web applications.</p>
+                </div>
             </div>
 
-            <div class="relative timeline-dot">
-                <h3 class="text-lg font-bold text-slate-900">Intermediate (ICS)</h3>
-                <span class="text-xs text-blue-600 font-semibold block my-1">Govt College for Women, Khanewal |
-                    2022</span>
-                <p class="text-sm text-slate-500 mt-1">Studied foundations of Computer Science, Mathematics, and
-                    Physics.</p>
+            <!-- NAVTTC Certification 2 -->
+            <div class="relative">
+                <div class="absolute -left-[31px] md:-left-[35px] top-1.5 w-4 h-4 rounded-full bg-blue-500 ring-4 ring-[#0b0f19]"></div>
+                <div class="glass-card p-6 rounded-2xl">
+                    <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">NAVTTC Certified Course</span>
+                    <h3 class="text-xl font-bold text-white mt-1">System Administration & IT Infrastructure Services</h3>
+                    <span class="text-xs text-slate-400 block mb-3">Issued via NAVTTC Program</span>
+                    <p class="text-slate-300 text-sm leading-relaxed">Specialized professional certification focusing on network configuration, server maintenance, infrastructure security protocols, and enterprise hardware/software troubleshooting.</p>
+                </div>
             </div>
 
-            <div class="relative timeline-dot">
-                <h3 class="text-lg font-bold text-slate-900">Matriculation (Science)</h3>
-                <span class="text-xs text-blue-600 font-semibold block my-1">Govt Girls H.S.S Shamkot | 2020</span>
-                <p class="text-sm text-slate-500 mt-1">Completed secondary school education with science subjects and
-                    computer basics.</p>
+            <!-- Internship -->
+            <div class="relative">
+                <div class="absolute -left-[31px] md:-left-[35px] top-1.5 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-[#0b0f19]"></div>
+                <div class="glass-card p-6 rounded-2xl">
+                    <span class="text-xs font-semibold text-indigo-400 uppercase tracking-wider">Professional Internship</span>
+                    <h3 class="text-xl font-bold text-white mt-1">Summer Intern — Al-Khidmat Foundation</h3>
+                    <span class="text-xs text-slate-400 block mb-3">Completed 2026</span>
+                    <p class="text-slate-300 text-sm leading-relaxed">Engaged in organizational IT workflows, structured database record management, and technological community support programs.</p>
+                </div>
             </div>
+
         </div>
     </section>
 
+    <!-- Technical Skills Section -->
     <section id="skills" class="py-20 px-4 max-w-4xl mx-auto">
-        <h2 class="text-2xl font-bold text-slate-900 border-b-4 border-blue-600 w-16 pb-1 mb-10" data-aos="fade-up">
-            Technical Stack</h2>
-        <div class="grid md:grid-cols-2 gap-8">
+        <h2 class="text-2xl font-bold text-white mb-12 flex items-center space-x-3" data-aos="fade-up">
+            <span class="w-8 h-1 bg-blue-500 rounded-full"></span>
+            <span>Core Technical Stack</span>
+        </h2>
+        <div class="grid md:grid-cols-2 gap-6" data-aos="fade-up">
 
-            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100" data-aos="fade-right">
-                <h4 class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4"><i
-                        class="fa fa-code text-blue-600 mr-2"></i> Web Development</h4>
+            <div class="glass-card p-8 rounded-3xl">
+                <div class="w-12 h-12 rounded-2xl bg-blue-600/20 text-blue-400 flex items-center justify-center text-xl mb-6">
+                    <i class="fa fa-code"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-4">Web Development</h3>
                 <div class="flex flex-wrap gap-2.5">
-                    <span class="bg-slate-100 text-slate-800 text-xs font-semibold px-3 py-2 rounded-lg">HTML</span>
-                    <span class="bg-slate-100 text-slate-800 text-xs font-semibold px-3 py-2 rounded-lg">CSS</span>
-                    <span
-                        class="bg-slate-100 text-slate-800 text-xs font-semibold px-3 py-2 rounded-lg">JavaScript</span>
-                    <span class="bg-slate-100 text-slate-800 text-xs font-semibold px-3 py-2 rounded-lg">PHP
-                        (Backend)</span>
-                    <span class="bg-slate-100 text-slate-800 text-xs font-semibold px-3 py-2 rounded-lg">MySQL
-                        (Database)</span>
+                    <span class="bg-slate-800 text-slate-200 text-xs font-medium px-3.5 py-2 rounded-xl border border-slate-700">HTML5 / CSS3</span>
+                    <span class="bg-slate-800 text-slate-200 text-xs font-medium px-3.5 py-2 rounded-xl border border-slate-700">JavaScript (ES6+)</span>
+                    <span class="bg-slate-800 text-slate-200 text-xs font-medium px-3.5 py-2 rounded-xl border border-slate-700">Tailwind CSS</span>
+                    <span class="bg-slate-800 text-slate-200 text-xs font-medium px-3.5 py-2 rounded-xl border border-slate-700">Bootstrap</span>
+                    <span class="bg-slate-800 text-slate-200 text-xs font-medium px-3.5 py-2 rounded-xl border border-slate-700">PHP Core</span>
+                    <span class="bg-slate-800 text-slate-200 text-xs font-medium px-3.5 py-2 rounded-xl border border-slate-700">MySQL Databases</span>
                 </div>
             </div>
 
-            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100" data-aos="fade-left">
-                <h4 class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4"><i
-                        class="fa fa-screwdriver-wrench text-blue-600 mr-2"></i> Tools & Office Skills</h4>
+            <div class="glass-card p-8 rounded-3xl">
+                <div class="w-12 h-12 rounded-2xl bg-emerald-600/20 text-emerald-400 flex items-center justify-center text-xl mb-6">
+                    <i class="fa fa-server"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-4">IT & Infrastructure Services</h3>
                 <div class="flex flex-wrap gap-2.5">
-                    <span class="bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-2 rounded-lg">Visual Studio
-                        Code</span>
-                    <span class="bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-2 rounded-lg">XAMPP</span>
-                    <span class="bg-slate-100 text-slate-800 text-xs font-semibold px-3 py-2 rounded-lg">MS Office
-                        (Word, Excel, PowerPoint)</span>
-                    <span class="bg-slate-100 text-slate-800 text-xs font-semibold px-3 py-2 rounded-lg">File
-                        Management</span>
-                    <span class="bg-slate-100 text-slate-800 text-xs font-semibold px-3 py-2 rounded-lg">Internet
-                        Browsing & Email Handling</span>
+                    <span class="bg-slate-800 text-slate-200 text-xs font-medium px-3.5 py-2 rounded-xl border border-slate-700">System Administration</span>
+                    <span class="bg-slate-800 text-slate-200 text-xs font-medium px-3.5 py-2 rounded-xl border border-slate-700">IT Infrastructure</span>
+                    <span class="bg-slate-800 text-slate-200 text-xs font-medium px-3.5 py-2 rounded-xl border border-slate-700">Network Troubleshooting</span>
+                    <span class="bg-slate-800 text-slate-200 text-xs font-medium px-3.5 py-2 rounded-xl border border-slate-700">Git & GitHub</span>
+                    <span class="bg-slate-800 text-slate-200 text-xs font-medium px-3.5 py-2 rounded-xl border border-slate-700">VS Code & XAMPP</span>
+                    <span class="bg-slate-800 text-slate-200 text-xs font-medium px-3.5 py-2 rounded-xl border border-slate-700">NAVTTC Certified</span>
                 </div>
             </div>
+
         </div>
     </section>
 
-    <section id="portfolio" class="py-20 px-4 bg-slate-900 text-white rounded-t-3xl">
-        <div class="max-w-5xl mx-auto">
-            <h2 class="text-2xl font-bold border-b-4 border-blue-500 w-16 pb-1 mb-2" data-aos="fade-up">Featured Web
-                Application</h2>
-            <p class="text-slate-400 text-sm mb-10 auto" data-aos="fade-up">A comprehensive Full-Stack Hotel Management
-                & Booking System built from scratch.</p>
+    <!-- Projects Section -->
+    <section id="portfolio" class="py-20 px-4 max-w-5xl mx-auto">
+        <h2 class="text-2xl font-bold text-white mb-4 flex items-center space-x-3" data-aos="fade-up">
+            <span class="w-8 h-1 bg-blue-500 rounded-full"></span>
+            <span>Featured Projects & Applications</span>
+        </h2>
+        <p class="text-slate-400 text-sm mb-12" data-aos="fade-up">Production-ready web applications and client systems built with modern UI/UX design and backend functionality.</p>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
 
-                <div class="bg-slate-800/60 rounded-xl border border-slate-800 overflow-hidden hover:border-blue-500/50 transition duration-300 flex flex-col justify-between shadow-lg group"
-                    data-aos="fade-up">
-                    <div>
-                        <div class="w-full h-44 bg-slate-950 overflow-hidden relative">
-                            <img src="images/booking.avif" alt="Hotel Room Booking Interface"
-                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-90"
-                                onerror="this.src='https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80'">
-                            <div
-                                class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-80">
-                            </div>
-                        </div>
-                        <div class="p-5">
-                            <h5 class="font-bold text-base mb-2 text-blue-400">Online Room Booking Portal</h5>
-                            <p class="text-xs text-slate-300 mb-4 leading-relaxed">
-                                Responsive user-facing interface featuring custom dynamic input fields for check-in
-                                dates, guest selectors, and real-time room pricing arrays.
-                            </p>
-                        </div>
+            <!-- Project 1: Hotel Management System (Replaced Tint Like a Boss) -->
+            <div class="glass-card rounded-3xl overflow-hidden hover:border-blue-500/40 transition duration-300 flex flex-col justify-between group" data-aos="fade-up">
+                <div>
+                    <div class="w-full h-48 bg-slate-950 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80" alt="Hotel Management System" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-85">
                     </div>
-                    <div class="p-5 pt-0">
-                        <div class="flex gap-1.5 flex-wrap">
-                            <span
-                                class="bg-slate-700/60 text-slate-200 text-[10px] px-2 py-0.5 rounded font-medium">HTML5</span>
-                            <span
-                                class="bg-slate-700/60 text-slate-200 text-[10px] px-2 py-0.5 rounded font-medium">Tailwind
-                                CSS</span>
-                            <span
-                                class="bg-slate-700/60 text-slate-200 text-[10px] px-2 py-0.5 rounded font-medium">JavaScript</span>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg mb-2 text-white">Hotel Management System</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                            Full-stack web application featuring room booking workflows, customer management, admin dashboard panels, and secure database integrations.
+                        </p>
+                        <div class="flex gap-1.5 flex-wrap mb-4">
+                            <span class="bg-blue-500/10 text-blue-400 text-[10px] font-semibold px-2.5 py-1 rounded-lg border border-blue-500/20">PHP / MySQL</span>
+                            <span class="bg-blue-500/10 text-blue-400 text-[10px] font-semibold px-2.5 py-1 rounded-lg border border-blue-500/20">Full-Stack</span>
                         </div>
                     </div>
                 </div>
-
-                <div class="bg-slate-800/60 rounded-xl border border-slate-800 overflow-hidden hover:border-blue-500/50 transition duration-300 flex flex-col justify-between shadow-lg group"
-                    data-aos="fade-up" data-aos-delay="100">
-                    <div>
-                        <div class="w-full h-44 bg-slate-950 overflow-hidden relative">
-                            <img src="images/login.avif" alt="Secure Admin Authentication Login"
-                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-90"
-                                onerror="this.src='https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80'">
-                            <div
-                                class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-80">
-                            </div>
-                        </div>
-                        <div class="p-5">
-                            <h5 class="font-bold text-base mb-2 text-yellow-400">Secure Admin Authentication</h5>
-                            <p class="text-xs text-slate-300 mb-4 leading-relaxed">
-                                Gateway login panel configured with session verification architectures to safely handle
-                                system coordinator privileges and dashboard protection.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="p-5 pt-0">
-                        <div class="flex gap-1.5 flex-wrap">
-                            <span class="bg-slate-700/60 text-slate-200 text-[10px] px-2 py-0.5 rounded font-medium">PHP
-                                Backend</span>
-                            <span
-                                class="bg-slate-700/60 text-slate-200 text-[10px] px-2 py-0.5 rounded font-medium">Session
-                                Auth</span>
-                            <span
-                                class="bg-slate-700/60 text-slate-200 text-[10px] px-2 py-0.5 rounded font-medium">MySQL</span>
-                        </div>
-                    </div>
+                <div class="p-6 pt-0 flex items-center justify-between border-t border-slate-800/80 mt-2">
+                    <span class="text-xs font-semibold text-slate-400 flex items-center space-x-1.5 py-2">
+                        <i class="fa fa-code"></i>
+                        <span>Desktop & Web App</span>
+                    </span>
+                    <a href="https://github.com/kainatkany70-source" target="_blank" class="text-xs font-semibold text-slate-300 hover:text-white flex items-center space-x-1.5 py-2">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub Source</span>
+                    </a>
                 </div>
-
-                <div class="bg-slate-800/60 rounded-xl border border-slate-800 overflow-hidden hover:border-blue-500/50 transition duration-300 flex flex-col justify-between shadow-lg group"
-                    data-aos="fade-up" data-aos-delay="200">
-                    <div>
-                        <div class="w-full h-44 bg-slate-950 overflow-hidden relative">
-                            <img src="images/dash.avif" alt="Hotel Management Metrics Dashboard"
-                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-90"
-                                onerror="this.src='https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&w=600&q=80'">
-                            <div
-                                class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-80">
-                            </div>
-                        </div>
-                        <div class="p-5">
-                            <h5 class="font-bold text-base mb-2 text-emerald-400">Central Control Dashboard</h5>
-                            <p class="text-xs text-slate-300 mb-4 leading-relaxed">
-                                Dynamic dashboard utilizing statistical status blocks to instantly process total
-                                bookings, available inventory rooms, active check-ins, and client billing logs.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="p-5 pt-0">
-                        <div class="flex gap-1.5 flex-wrap">
-                            <span class="bg-blue-600 text-white text-[10px] px-2 py-0.5 rounded font-medium">Relational
-                                SQL</span>
-                            <span class="bg-slate-700/60 text-slate-200 text-[10px] px-2 py-0.5 rounded font-medium">PHP
-                                Core</span>
-                            <span class="bg-slate-700/60 text-slate-200 text-[10px] px-2 py-0.5 rounded font-medium">UI
-                                Dash</span>
-                        </div>
-                    </div>
-                </div>
-
             </div>
+
+            <!-- Project 2: Spotless House Cleaning OC -->
+            <div class="glass-card rounded-3xl overflow-hidden hover:border-blue-500/40 transition duration-300 flex flex-col justify-between group" data-aos="fade-up" data-aos-delay="100">
+                <div>
+                    <div class="w-full h-48 bg-slate-950 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=80" alt="Spotless House Cleaning OC" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-85">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg mb-2 text-white">Spotless House Cleaning OC</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                            Commercial cleaning business platform built with Tailwind CSS, featuring modern service grids, clean typography, and mobile-friendly layouts.
+                        </p>
+                        <div class="flex gap-1.5 flex-wrap mb-4">
+                            <span class="bg-emerald-500/10 text-emerald-400 text-[10px] font-semibold px-2.5 py-1 rounded-lg border border-emerald-500/20">Tailwind CSS</span>
+                            <span class="bg-emerald-500/10 text-emerald-400 text-[10px] font-semibold px-2.5 py-1 rounded-lg border border-emerald-500/20">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6 pt-0 flex items-center justify-between border-t border-slate-800/80 mt-2">
+                    <a href="https://spotlesshousecleaningoc.com/" target="_blank" class="text-xs font-semibold text-blue-400 hover:text-blue-300 flex items-center space-x-1.5 py-2">
+                        <i class="fa fa-external-link-alt"></i>
+                        <span>Live Preview</span>
+                    </a>
+                    <a href="https://github.com/kainatkany70-source" target="_blank" class="text-xs font-semibold text-slate-300 hover:text-white flex items-center space-x-1.5 py-2">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 3: Houston Texas Fence -->
+            <div class="glass-card rounded-3xl overflow-hidden hover:border-blue-500/40 transition duration-300 flex flex-col justify-between group" data-aos="fade-up" data-aos-delay="200">
+                <div>
+                    <div class="w-full h-48 bg-slate-950 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80" alt="Houston Texas Fence" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-85">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg mb-2 text-white">Houston Texas Fence Service</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                            Specialized contractor website showcasing service portfolios, quote request forms, and high-performance cross-device adaptability.
+                        </p>
+                        <div class="flex gap-1.5 flex-wrap mb-4">
+                            <span class="bg-indigo-500/10 text-indigo-400 text-[10px] font-semibold px-2.5 py-1 rounded-lg border border-indigo-500/20">Frontend Dev</span>
+                            <span class="bg-indigo-500/10 text-indigo-400 text-[10px] font-semibold px-2.5 py-1 rounded-lg border border-indigo-500/20">UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6 pt-0 flex items-center justify-between border-t border-slate-800/80 mt-2">
+                    <a href="https://houstontexasfence.com/" target="_blank" class="text-xs font-semibold text-blue-400 hover:text-blue-300 flex items-center space-x-1.5 py-2">
+                        <i class="fa fa-external-link-alt"></i>
+                        <span>Live Preview</span>
+                    </a>
+                    <a href="https://github.com/kainatkany70-source" target="_blank" class="text-xs font-semibold text-slate-300 hover:text-white flex items-center space-x-1.5 py-2">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+
         </div>
     </section>
 
-    <section id="services" class="py-20 px-4 bg-slate-900 border-t border-slate-800 text-white pb-24">
-        <div class="max-w-4xl mx-auto">
-            <h2 class="text-2xl font-bold border-b-4 border-blue-500 w-16 pb-1 mb-10" data-aos="fade-up">Services</h2>
-            <div class="grid md:grid-cols-2 gap-6">
+    <!-- Services Section -->
+    <section id="services" class="py-20 px-4 max-w-4xl mx-auto">
+        <h2 class="text-2xl font-bold text-white mb-12 flex items-center space-x-3" data-aos="fade-up">
+            <span class="w-8 h-1 bg-blue-500 rounded-full"></span>
+            <span>Professional Services</span>
+        </h2>
+        <div class="grid md:grid-cols-3 gap-6" data-aos="fade-up">
 
-                <div class="bg-slate-800/40 p-6 rounded-xl border border-slate-800 hover:border-blue-500/40 transition"
-                    data-aos="zoom-in">
-                    <i class="fa fa-code text-2xl text-blue-400 mb-4 block"></i>
-                    <h4 class="text-base font-bold mb-2">Frontend Development</h4>
-                    <p class="text-slate-400 text-xs leading-relaxed">Converting mockups and layouts into clean,
-                        completely responsive webpage modules using structured HTML, CSS, and JavaScript code.</p>
-                </div>
-
-                <div class="bg-slate-800/40 p-6 rounded-xl border border-slate-800 hover:border-emerald-500/40 transition"
-                    data-aos="zoom-in" data-aos-delay="100">
-                    <i class="fa fa-server text-2xl text-emerald-400 mb-4 block"></i>
-                    <h4 class="text-base font-bold mb-2">Backend Application Programming</h4>
-                    <p class="text-slate-400 text-xs leading-relaxed">Developing backends for order systems, data
-                        management portals, user sessions, and database query setups using PHP and MySQL over XAMPP
-                        local networks.</p>
-                </div>
-
+            <div class="glass-card p-8 rounded-3xl hover:border-blue-500/40 transition">
+                <i class="fa fa-code text-2xl text-blue-400 mb-4 block"></i>
+                <h3 class="text-base font-bold text-white mb-2">Frontend Engineering</h3>
+                <p class="text-slate-400 text-xs leading-relaxed">Responsive layouts, clean component structuring, and interactive interfaces using Tailwind CSS and JavaScript.</p>
             </div>
+
+            <div class="glass-card p-8 rounded-3xl hover:border-emerald-500/40 transition">
+                <i class="fa fa-server text-2xl text-emerald-400 mb-4 block"></i>
+                <h3 class="text-base font-bold text-white mb-2">Backend & Database</h3>
+                <p class="text-slate-400 text-xs leading-relaxed">Secure data processing, relational table normalization, and dynamic PHP/MySQL application features.</p>
+            </div>
+
+            <div class="glass-card p-8 rounded-3xl hover:border-indigo-500/40 transition">
+                <i class="fa fa-network-wired text-2xl text-indigo-400 mb-4 block"></i>
+                <h3 class="text-base font-bold text-white mb-2">IT & System Support</h3>
+                <p class="text-slate-400 text-xs leading-relaxed">System administration, network troubleshooting, and foundational IT infrastructure management.</p>
+            </div>
+
         </div>
     </section>
 
+    <!-- Contact Section -->
     <section id="contact" class="py-20 px-4 max-w-4xl mx-auto">
-        <h2 class="text-2xl font-bold text-slate-900 border-b-4 border-blue-600 w-16 pb-1 mb-10" data-aos="fade-up">
-            Contact</h2>
+        <h2 class="text-2xl font-bold text-white mb-12 flex items-center space-x-3" data-aos="fade-up">
+            <span class="w-8 h-1 bg-blue-500 rounded-full"></span>
+            <span>Get In Touch</span>
+        </h2>
         <div class="grid md:grid-cols-2 gap-8">
 
-            <div class="space-y-4 text-slate-600" data-aos="fade-right">
-                <p class="text-base">Have a project requirements or web task that needs execution? Let's connect.</p>
-                <div class="flex items-center space-x-3 text-sm pt-4">
-                    <i class="fa fa-envelope text-blue-600 text-base w-5"></i>
-                    <span class="font-medium">javedkainat493@gmail.com</span>
+            <div class="glass-card p-8 rounded-3xl space-y-6" data-aos="fade-right">
+                <p class="text-slate-300 text-sm leading-relaxed">Have project requirements, a web task, or an IT role that needs execution? Let's connect and build something exceptional.</p>
+                <div class="space-y-4 pt-2">
+                    <div class="flex items-center space-x-4 text-sm text-slate-300">
+                        <div class="w-10 h-10 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center flex-shrink-0">
+                            <i class="fa fa-envelope"></i>
+                        </div>
+                        <span class="font-medium">javedkainat493@gmail.com</span>
+                    </div>
+                    <div class="flex items-center space-x-4 text-sm text-slate-300">
+                        <div class="w-10 h-10 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center flex-shrink-0">
+                            <i class="fa fa-phone"></i>
+                        </div>
+                        <span class="font-medium">0317-7831840</span>
+                    </div>
+                    <div class="flex items-center space-x-4 text-sm text-slate-300">
+                        <div class="w-10 h-10 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center flex-shrink-0">
+                            <i class="fa fa-map-marker-alt"></i>
+                        </div>
+                        <span class="font-medium">Basti Shamkot, Khanewal</span>
+                    </div>
                 </div>
-                <div class="flex items-center space-x-3 text-sm">
-                    <i class="fa fa-phone text-blue-600 text-base w-5"></i>
-                    <span class="font-medium">0317-7831840</span>
-                </div>
-                <div class="flex items-center space-x-3 text-sm">
-                    <i class="fa fa-map-marker-alt text-blue-600 text-base w-5"></i>
-                    <span class="font-medium">Basti Shamkot, Khanewal</span>
-                </div>
-            </div>
+            </div> 
 
-            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100" data-aos="fade-left">
-                <h4 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-4">Send Message Direct</h4>
-                <form action="https://api.web3forms.com/submit" method="POST" class="space-y-3 text-sm">
+            <div class="glass-card p-8 rounded-3xl" data-aos="fade-left">
+                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-6">Send Direct Message</h3>
+                <form action="https://api.web3forms.com/submit" method="POST" class="space-y-4 text-sm">
                     <input type="hidden" name="access_key" value="521aade7-807f-49cf-961b-3276194e83d0">
 
-                    <input type="text" name="name" placeholder="Your Identity Name"
-                        class="w-full px-4 py-2.5 border border-slate-200 rounded-lg focus:outline-none focus:ring-1 focus:ring-blue-500 bg-slate-50"
-                        required>
+                    <input type="text" name="name" placeholder="Your Name" class="w-full px-4 py-3 border border-slate-700 rounded-xl focus:outline-none focus:border-blue-500 bg-slate-900/50 text-white placeholder-slate-500" required>
 
-                    <input type="email" name="email" placeholder="Your Email Address"
-                        class="w-full px-4 py-2.5 border border-slate-200 rounded-lg focus:outline-none focus:ring-1 focus:ring-blue-500 bg-slate-50"
-                        required>
+                    <input type="email" name="email" placeholder="Your Email Address" class="w-full px-4 py-3 border border-slate-700 rounded-xl focus:outline-none focus:border-blue-500 bg-slate-900/50 text-white placeholder-slate-500" required>
 
-                    <textarea name="message" placeholder="Your Project Requirements..." rows="4"
-                        class="w-full px-4 py-2.5 border border-slate-200 rounded-lg focus:outline-none focus:ring-1 focus:ring-blue-500 bg-slate-50"
-                        required></textarea>
+                    <textarea name="message" placeholder="Your Project Requirements..." rows="4" class="w-full px-4 py-3 border border-slate-700 rounded-xl focus:outline-none focus:border-blue-500 bg-slate-900/50 text-white placeholder-slate-500" required></textarea>
 
                     <input type="hidden" name="redirect" value="https://web3forms.com/success">
 
-                    <button type="submit"
-                        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 rounded-lg transition shadow-md shadow-blue-600/10">
-                        Transmit Message
+                    <button type="submit" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-semibold py-3.5 rounded-xl transition shadow-lg shadow-blue-600/20">
+                        Send Message
                     </button>
                 </form>
             </div>
@@ -346,7 +374,8 @@
         </div>
     </section>
 
-    <footer class="bg-slate-950 text-slate-400 text-center py-6 text-xs border-t border-slate-900">
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-500 text-center py-8 text-xs border-t border-slate-900">
         <p>&copy; 2026 Kainat Javed. All Rights Reserved.</p>
     </footer>
 
